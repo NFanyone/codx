@@ -1,0 +1,82 @@
+JAVA SCRIPT
+
+1. tag const adalah tag dynamic yang isinya tidak bisa diubah
+2. tag let adlaah tag yang isinya statis atau isinua bisa diubah
+3. tag function adalah tag yang berfungsi untuk memberikan fungsi.
+
+condition statement:
+
+function generateBiodata() {
+	let generasi;
+	
+	if (//tuliskan kondisi yang diinginkan//){
+		generasi = "generasi 1";
+}
+	else if (??tuliskan kondisi yang diinginkan//){
+		generasi = "generasi 2";
+}
+	else if {}
+	else {}
+
+
+return console.log ("tuliskan statement yang diinginkan")
+
+}
+
+
+
+
+
+untuk memunculkan kondisi diatas ke tampilan web (sebelumnya hanya terlihat di console) maka:
+
+deklasrasikan atribut "id" kedalam tag <div></div> pada html
+
+exm:
+
+<div id="biodata"></div>
+
+deklasrasikan variable(nama id pada atribut id diatas) dengan tag const/let pada tab java script.
+
+exm:
+
+const biodata = document.getElementById("biodata"); (jika nilai atau isinya tidak berubah-ubah), namun gunakan:
+
+let biodata = document.getElementById("biodata"); (jika isi dari id nya ingin berubah-ubah).
+
+exm:
+
+const nama = "Chaeril Anugrah"
+let usia = 5;
+
+let biodata = document.getElementById('biodata');
+console.log(biodata);
+
+function generatrBiodata() {
+let generasi;
+
+    if (usia >= 0 && usia <= 5) {
+        generasi = "generasi balita"
+    } else if (usia >= 6 && usia <= 11) {
+        generasi = "anak-anak"
+    } else if (usia >=12 && usia <= 25) {
+        generasi = "generasi remaja"
+    } else if (usia >= 26 && usia <= 45) {
+        generasi = "generasi dewasa" 
+    } else if (usia >= 46 && usia <= 60) {
+        generasi= "generasi lansia"
+    } else {
+        generasi= "generasi fosil HAHAHA"
+    } 
+
+    return biodata.innerHTML = generasi
+
+}
+
+console.log(nama);
+console.log(usia);
+generatrBiodata();
+
+
+
+
+

@@ -1,0 +1,20 @@
+{
+  "name": "sesi-7",
+  "version": "1.0.0",
+  "description": "sesi 7 cuyuniversity backend",
+  "keywords": [
+    "N",
+    "4.0"
+  ],
+  "license": "ISC",
+  "author": "Chaeril Anugrah",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "nyala": "nodemon index.js"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.10",
+    "rupiah-format": "^1.0.0"
+  }
+}

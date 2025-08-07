@@ -1,0 +1,1 @@
+untuk memanggil "class" pada css menggunakan tanda titik ".", sedangkan untuk memanggil "id" menggunakan tanda pagar "#".
